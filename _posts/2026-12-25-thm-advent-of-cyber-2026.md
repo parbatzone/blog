@@ -5,7 +5,7 @@ categories: [TryHackMe]
 tags: [advent-of-cyber, learning]
 ---
 
-TryHackMe's Advent of Cyber 2026 ran a new room every day from 1 to 24 December. I finished [23 / 24 - update after Day 24] rooms.
+TryHackMe's Advent of Cyber 2026 ran a new room every day from 1 to 24 December. I finished all 24 rooms.
 
 ## Why I joined
 
